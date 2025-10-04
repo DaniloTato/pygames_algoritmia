@@ -2,6 +2,7 @@
 import pygame
 
 #hola
+#hola2
 
 # pygame setup
 pygame.init()
